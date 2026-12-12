@@ -71,7 +71,7 @@ Curious by nature, endlessly fascinated by how things work, and always looking f
 
 </div>
 
-✦ ───────────────────────────────────── ✦
+---
 
 <div align="center">
 
