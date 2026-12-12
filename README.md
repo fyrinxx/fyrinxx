@@ -4,11 +4,11 @@
 
 <br>
 
-✦ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ✦
+---
 
 <img src="assets/newton.png" width="100%" alt="Newton's First Law">
 
-✦ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ✦
+---
 
 </div>
 
@@ -35,7 +35,7 @@ Curious by nature, endlessly fascinated by how things work, and always looking f
 </tr>
 </table>
 
-✦ ───────────────────────────────────── ✦
+---
 
 ## ⋆ Tech Universe
 
@@ -57,7 +57,7 @@ Curious by nature, endlessly fascinated by how things work, and always looking f
 <img src="https://skillicons.dev/icons?i=linux" alt="Linux, Ethical Hacking, Quant trading">
 </p>
 
-✦ ───────────────────────────────────── ✦
+---
 
 ## ✦ Stats
 
